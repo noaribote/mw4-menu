@@ -1,0 +1,4 @@
+@media screen and (max-width: 1824px) {
+    .prebody { display: block !important; }
+    #chargement, img, .spaceOpacity { display: none; }
+}

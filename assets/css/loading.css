@@ -1,0 +1,32 @@
+@import url('src/keyframes.css');
+#chargement {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: var(--modalColor);
+    z-index: 99;
+    display: flex;
+}
+#charg-main {
+    display: flex;
+    animation: load 0.2s forwards;
+}
+.main { width: 800px; height: 400px; }
+.main img { position: absolute; }
+#play {
+    position: relative;
+    top: 50px;
+    padding: 10px 20px;
+    font-size: 40px;
+    border: 2px solid var(--yellowColor);
+    background: transparent;
+    color: white;
+    text-transform: uppercase;
+    text-shadow: none;
+    transition: 0.2s ease-in-out;
+}
+#play:hover {
+    cursor: pointer;
+    background: var(--yellowColor);
+    text-shadow: var(--textshadow);
+}

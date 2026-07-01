@@ -1,0 +1,160 @@
+@import url("container.css");
+.spaceOpacity {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: linear-gradient(to bottom right, transparent, rgba(0, 0, 0, 0.712) 95%);
+}
+#bgLogo {
+    position: absolute;
+    top: 100px; right: 90px;
+    height: auto; width: var(--widthLOGO);
+}
+.bgVideo {
+    position: absolute;
+    top: 0; left: 0;
+    min-width: 100%;
+    min-height: 100%;
+    z-index: -1;
+}
+.button2-cls {
+    position: absolute;
+    width: 180px; height: calc((var(--widthLOGO) / 3.2) * 1.3);
+    right: calc(((var(--widthLOGO) / 1.6) * 1.3) + 20px); bottom: 240px;
+}
+.button2 {
+    margin: 10px;
+    width: calc(100% - 20px); height: calc(((var(--widthLOGO) / 3.2) * 1.3) / 1.5);
+    border: none; text-decoration: none;
+    font-size: 40px;
+    color: white;
+    transition: 0.2s ease-in-out;
+}
+.button {
+    width: calc(var(--widthLOGO) / 1.6);
+    height: calc(var(--widthLOGO) / 3.2);
+    border: none; text-decoration: none;
+    background-size: cover !important;
+    background-position: center !important;
+    position: relative;
+    margin: 10px;
+    transition: 0.2s ease-in-out;
+}
+.button span {
+    background-color: var(--yellowColor);
+    text-shadow: var(--textshadow);
+    font-size: 30px;
+    color: white;
+    position: absolute;
+    bottom: 0; right: 0;
+    width: 100%; height: 35px;
+    border-radius: 0 0 7px 7px;
+    transition: 0.2s ease-in-out;
+}
+.button span mark {
+    opacity: 0;
+    position: relative;
+    top: -15px;
+    text-shadow: var(--textshadow);
+    font-size: 18px;
+    background: none;
+    text-decoration: none;
+    color: white;
+    border-radius: 0 0 7px 7px;
+    transition: 0.1s;
+    font-family: 'hitmarkerREG', sans-serif;
+}
+.button:hover, .button2:hover {
+    cursor: pointer;
+    transform: scale(1.05);
+}
+.button:hover span { height: 60px; }
+.button:hover span mark {
+    transition: 0.2s 0.2s;
+    opacity: 100%;
+}
+#campagne {
+    background-image: url('../images/mods/campagne.webp');
+    width: calc((var(--widthLOGO) / 1.6) * 1.3) !important;
+    height: calc((var(--widthLOGO) / 3.2) * 1.3) !important;
+    position: absolute;
+    right: 0; bottom: 240px;
+}
+#multiplayer { background-image: url('../images/mods/multijoueur.webp'); }
+#coop { background-image: url('../images/mods/ops.webp'); }
+#dmz { background-image: url('../images/mods/dmz.webp'); }
+#warzone { background-image: url('../images/mods/warzone.webp'); }
+.contentModeJeu {
+    color: white;
+    align-items: start !important;
+    justify-content: start !important;
+    height: 500px; width: 700px;
+    position: absolute;
+    top: calc(130px + 50px + 40px); left: 110px;
+}
+.contentModeJeu h2 {
+    text-transform: uppercase;
+    font-size: 120px;
+    font-family: 'hitmarkerIT', sans-serif;
+    text-shadow: var(--textshadow);
+}
+.contentModeJeu h2 span {
+    font-size: 60px;
+    top: 130px;
+    position: absolute;
+    right: 0;
+}
+.contentModeJeu button {
+    background: var(--greyYellowColor);
+    text-decoration: none;
+    border: none;
+    border-radius: 15px 5px 5px 5px;
+    padding: 5px 20px;
+    font-size: 30px;
+    margin: 5px;
+    text-align: left;
+    width: 375px;
+    color: white;
+    font-family: 'hitmarkerMID', sans-serif;
+    transition: 0.1s ease-in-out;
+    position: relative;
+}
+.contentModeJeu button::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%) translateX(0);
+    width: 0;
+    height: 0;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    border-left: 15px solid var(--yellowColor);
+    opacity: 0;
+    transition: 0.1s ease-in-out;
+}
+.contentModeJeu button:hover {
+    cursor: pointer;
+    text-shadow: var(--textshadow);
+    background: var(--yellowColor);
+}
+.contentModeJeu button:hover:not(.contentModeJeu button:disabled)::before {
+    opacity: 1;
+    transform: translateY(-50%) translateX(35px);
+}
+.contentModeJeu button:disabled {
+    background: rgb(24, 24, 22);
+    color: rgb(129, 129, 129);
+    opacity: 80%;
+}
+.contentModeJeu button:disabled:hover {
+    background: rgb(24, 24, 22);
+    text-shadow: none;
+    cursor: default;
+}
+#playCampaignPOP { cursor: none; display: none; z-index: 999 !important; }
+#playCampaignPOP, #playCampaignPOP video {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: auto;
+}

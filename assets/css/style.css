@@ -1,0 +1,110 @@
+@import url('loading.css');
+@import url('dash.css');
+@import url('src/media.css');
+@font-face {
+    font-family: 'hitmarkerBOLD';
+    src: url('../fonts/HitmarkerText-Bold.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'hitmarkerIT';
+    src: url('../fonts/HitmarkerText-Italic.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'hitmarkerMID';
+    src: url('../fonts/HitmarkerText-Medium.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'hitmarkerREG';
+    src: url('../fonts/HitmarkerText-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+:root {
+    --greyYellowColor: rgb(24, 23, 16);
+    --widthLOGO: 700px;
+    --modalColor: rgba(14, 13, 2, 0.925);
+    --yellowColor: #ffcf00;
+    --textshadow: -1px -1px 4px rgba(0, 0, 0, 0.250), 1px -1px 4px rgba(0, 0, 0, 0.250), -1px 1px 4px rgba(0, 0, 0, 0.250), 1px 1px 4px rgba(0, 0, 0, 0.250);
+}
+* {
+    margin: 0; padding: 0;
+    user-select: none;
+}
+body {
+    height: 100vh;
+    overflow: hidden;
+    background: black;
+    font-family: 'hitmarkerBOLD', sans-serif;
+}
+button { font-family: 'hitmarkerBOLD', sans-serif; }
+.prebody {
+    display: none;
+    background: white;
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    z-index: 999;
+}
+.FlexCenter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.FlexCenter2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.background {
+    border-radius: 7px;
+    background: linear-gradient(to bottom, var(--greyYellowColor) 0%, var(--greyYellowColor) 90%, var(--yellowColor) 90%, var(--yellowColor) 100%);
+}
+#graphics {
+    position: absolute;
+    top: 0; left: 0;
+    width: 50%; height: 100%;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.877), transparent);
+}
+#textures {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: transparent;
+    pointer-events: none;
+}
+#textures::before,
+#textures::after {
+    content: "";
+    position: absolute;
+    top: -10%;
+    left: -10%;
+    width: 220%;
+    height: 120%;
+    background-image: url('../images/textures/smoke.webp');
+    background-repeat: repeat-x;
+    background-size: auto 100%;
+    background-position: bottom;
+    will-change: transform;
+}
+#textures::before {
+    opacity: 0.35;
+    transform: translate(0, 0) scale(1);
+    animation: smokeMoveA 120s linear infinite;
+}
+#textures::after {
+    opacity: 0.25;
+    transform: translate(0, 0.5%) scale(1.02);
+    animation: smokeMoveB 100s linear infinite reverse;
+    filter: blur(1px);
+}
+#mainMenuMW4 { display: block; }
+#campagneMenu, #warzoneMenu, #dmzMenu, #coopMenu, #multiMenu { display: none; }

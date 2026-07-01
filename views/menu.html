@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr-FR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MODERN WARFARE 4 | Concept menu</title>
+    <link rel="icon" type="image/png" sizes="16x16" href="../assets/images/logo.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <div class="prebody">Veuillez utiliser la version ordinateur...</div>
+    <div id="chargement" class="FlexCenter">
+        <div id="charg-main" class="main background FlexCenter">
+            <img src="../assets/images/cod.png">
+            <button id="play" class="btn">lancer</button>
+        </div>
+    </div>
+    <div id="playCampaignPOP">
+        <video id="videoCampaign" src="../assets/videos/Call_of_Duty_Modern_Warfare_4_Bande-annonce_de_revelation.mp4" muted></video>
+    </div>
+    <div id="container">
+        <div id="containerOF" class="background FlexCenter">
+            <div class="containerContent">
+                <button class="btn FlexCenter" onclick="window.electronAPI.openExternalLink('https:/' + '/' +  'alous.fr/')">
+                    <span><i class="fa-solid fa-circle-question"></i></span>
+                    <span>Développé par ALOUS FRANCE</span>
+                </button>
+                <button class="btn FlexCenter" onclick="window.electronAPI.openExternalLink('https:/' + '/' +  'alous.fr/index?page=developers')">
+                    <span><i class="fa-solid fa-people-group"></i></span>
+                    <span>Voir notre équipe</span>
+                </button>
+                <button class="btn FlexCenter" onclick="window.electronAPI.openExternalLink('https:/' + '/' +  'alous.fr/index?page=services')">
+                    <span><i class="fa-solid fa-code"></i></span>
+                    <span>Développement WEB</span>
+                </button>
+                <button class="btn FlexCenter" onclick="window.electronAPI.openExternalLink('https:/' + '/' +  'alous.fr/index?page=services')">
+                    <span><i class="fa-solid fa-magnifying-glass"></i></span>
+                    <span>Référencement SEO</span>
+                </button>
+                <button class="btn FlexCenter" onclick="window.electronAPI.openExternalLink('https:/' + '/' +  'alous.fr/index?page=estimate')">
+                    <span><i class="fa-solid fa-truck-fast"></i></span>
+                    <span>Commandez votre site maintenant</span>
+                </button>
+                <button class="btn FlexCenter" onclick="window.electronAPI.openExternalLink('https:/' + '/' +  'alous.fr/qr')">
+                    <span><i class="fa-solid fa-qrcode"></i></span>
+                    <span>Scannez pour plus d'informations</span>
+                </button>
+            </div>
+            <button id="toCloseContainer" class="btn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+    </div>
+    <img class="bgVideo" src="" id="background-type-image">
+    <video class="bgVideo" src="../assets/videos/background-menu.webm" muted autoplay loop id="background-type-video"></video>
+    <div id="graphics"></div><div id="textures"></div>
+    <div id="mainMenuMW4" class="spaceOpacity">
+        <img id="bgLogo" src="../assets/images/logo.png">
+        <div class="FlexCenter" style="position: absolute; bottom: 70px; right: 0; width: 100%;">
+            <div class="FlexCenter2" style="position: relative;">
+                <div class="button2-cls FlexCenter">
+                    <button class="btn button2 background" onclick="document.getElementById('container').style.display = 'block'"><i class="fa-solid fa-gear"></i></button>
+                    <button class="btn button2 background" onclick="document.getElementById('container').style.display = 'block'"><i class="fa-solid fa-user-group"></i></button>
+                </div>
+                <button id="campagne" class="btn button background">
+                    <span>Campagne<br><mark>Continuez l'histoire de MODERN WARFARE</mark></span>
+                </button>
+                <button id="warzone" class="btn button background">
+                    <span>WARZONE<br><mark>Découvrez le Battle Royale</mark></span>
+                </button>
+                <button id="dmz" class="btn button background">
+                    <span>Extraction DMZ<br><mark>Découvrez le mode Extraction</mark></span>
+                </button>
+                <button id="coop" class="btn button background">
+                    <span>Opérations Spéciales<br><mark>Jouez des scénarios de guerre terrestres</mark></span>
+                </button>
+                <button id="multiplayer" class="btn button background">
+                    <span>Multijoueur<br><mark>Jouez avec votre escouade</mark></span>
+                </button>
+            </div>
+        </div>
+    </div>
+    <div id="campagneMenu" class="spaceOpacity">
+        <div class="contentModeJeu FlexCenter">
+            <h2>CAMPAGNE</h2>
+            <button disabled>Continuer</button>
+            <button disabled>Recommencer la mission</button>
+            <button disabled>Sélectionner une mission</button>
+            <button class="btn" id="playCampaign">Nouvelle partie</button>
+            <button class="btn" onclick="document.getElementById('container').style.display = 'block'">Options de sauvegarde</button>
+            <button class="btn quitterOption" onclick="changeSound()" data-page="campagneMenu">Quitter</button>
+        </div>
+    </div>
+    <div id="warzoneMenu" class="spaceOpacity">
+        <div class="contentModeJeu FlexCenter">
+            <h2>WARZONE</h2>
+            <button class="btn" onclick="document.getElementById('container').style.display = 'block'">Jouer en solo</button>
+            <button class="btn" onclick="document.getElementById('container').style.display = 'block'">Partie privée</button>
+            <button class="btn" onclick="document.getElementById('container').style.display = 'block'">Changer de mode</button>
+            <button class="btn" onclick="document.getElementById('container').style.display = 'block'">Changer de classe</button>
+            <button class="btn" onclick="document.getElementById('container').style.display = 'block'">Customisations</button>
+            <button class="btn quitterOption" onclick="changeSound()" data-page="warzoneMenu">Quitter</button>
+        </div>
+    </div>
+    <div id="dmzMenu" class="spaceOpacity">
+        <div class="contentModeJeu FlexCenter">
+            <h2>EXTRACTION <span>DMZ</span></h2>
+            <button class="btn" onclick="document.getElementById('container').style.display = 'block'">Jouer</button>
+            <button class="btn" onclick="document.getElementById('container').style.display = 'block'">Inventaire de mission</button>
+            <button class="btn" onclick="document.getElementById('container').style.display = 'block'">Changer de classe</button>
+            <button class="btn" onclick="document.getElementById('container').style.display = 'block'">Customisations</button>
+            <button class="btn quitterOption" onclick="changeSound()" data-page="dmzMenu">Quitter</button>
+        </div>
+    </div>
+    <div id="coopMenu" class="spaceOpacity">
+        <div class="contentModeJeu FlexCenter">
+            <h2>OPERATIONS <span>SPECIALES</span></h2>
+            <button class="btn" onclick="document.getElementById('container').style.display = 'block'">Jouer</button>
+            <button class="btn" onclick="document.getElementById('container').style.display = 'block'">Sélectionner une mission</button>
+            <button disabled>Historique des missions</button>
+            <button class="btn quitterOption" onclick="changeSound()" data-page="coopMenu">Quitter</button>
+        </div>
+    </div>
+    <div id="multiMenu" class="spaceOpacity">
+        <div class="contentModeJeu FlexCenter">
+            <h2>MULTIJOUEUR</h2>
+            <button class="btn" onclick="document.getElementById('container').style.display = 'block'">Jouer</button>
+            <button class="btn" onclick="document.getElementById('container').style.display = 'block'">Partie privée</button>
+            <button class="btn" onclick="document.getElementById('container').style.display = 'block'">Changer de mode</button>
+            <button class="btn" onclick="document.getElementById('container').style.display = 'block'">Changer de classe</button>
+            <button class="btn" onclick="document.getElementById('container').style.display = 'block'">Customisations</button>
+            <button class="btn quitterOption" onclick="changeSound()" data-page="multiMenu">Quitter</button>
+        </div>
+    </div>
+    <audio id="soundtrack" src="../assets/audios/mw4.opus" loop></audio>
+</body>
+<script type="module"> import { changeSound } from '../assets/js/functions.js'; window.changeSound = changeSound; </script>
+<script>
+    const hoverSound = new Audio("../assets/audios/buttons/hover.wav");
+    const clickSound = new Audio("../assets/audios/buttons/click.wav");
+    document.querySelectorAll(".btn").forEach(btn => {
+        btn.addEventListener("mouseover", () => {
+            hoverSound.currentTime = 0;
+            hoverSound.volume = 0.03;
+            hoverSound.play();
+        });
+        btn.addEventListener("click", () => {
+            clickSound.currentTime = 0;
+            clickSound.play();
+        });
+    });
+</script>
+<script src="../assets/js/script.js" type="module"></script>
+</html>

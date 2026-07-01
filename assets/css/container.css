@@ -1,0 +1,90 @@
+#container {
+    z-index: 999 !important;
+    display: none;
+    width: 100%;
+    background: var(--modalColor);
+}
+#container, #containerOF {
+    position: absolute;
+    top: 0; right: 0;
+    height: 100%;
+}
+#containerOF {
+    position: absolute;
+    top: 0; right: 0;
+    width: 47%;
+    opacity: 0;
+    transform: translateX(30%);
+    border-radius: 0 !important;
+    animation: appearContainer 0.2s forwards;
+}
+.containerContent {
+    position: absolute;
+    top: calc(70px + 100px); right: 0;
+    width: calc(100% - 80px);
+    margin: 0 40px;
+    min-height: 200px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+.containerContent button {
+    background: var(--greyYellowColor);
+    border: 2px solid rgb(36, 34, 23);
+    transform: scale(1);
+    color: white;
+    font-size: 20px;
+    transition: 0.1s ease-in-out;
+    border-radius: 17px;
+    margin: 5px;
+    height: 200px;
+    font-family: 'hitmarkerREG', sans-serif;
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+.containerContent button::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -60%;
+    width: 40%;
+    height: 100%;
+    background: linear-gradient(
+        110deg,
+        transparent 0%,
+        rgba(255, 255, 255, 0.027) 50%,
+        transparent 100%
+    );
+    transform: skewX(-20deg);
+    z-index: 0;
+}
+.containerContent button:hover::after { left: 130%; transition: left 0.7s; }
+.containerContent button:hover {
+    cursor: pointer;
+    border: 2px solid var(--yellowColor);
+    transform: scale(1.01);
+    background: rgba(128, 128, 128, 0.055);
+}
+.containerContent button i {
+    transition: 0.1s ease-in-out;
+    color: white;
+    font-size: 80px;
+    margin: 10px;
+}
+#toCloseContainer {
+    position: absolute;
+    bottom: 20px; left: 30px;
+    width: 60px; height: 60px;
+    border-radius: 5px;
+    font-size: 40px;
+    background: var(--greyYellowColor);
+    color: white;
+    text-shadow: none;
+    border: 1px solid var(--yellowColor);
+    transition: 0.1s ease-in-out;
+}
+#toCloseContainer:hover {
+    cursor: pointer;
+    background: var(--greyYellowColor);
+    text-shadow: var(--textshadow);
+}
