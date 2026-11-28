@@ -31,7 +31,7 @@
 
 ## Pourquoi ce projet ?
 
-Ce projet propose une interprétation visuelle d’un menu principal pour **Modern Warfare 4**. Il met en scène plusieurs modes de jeu et une interface immersive dans une application Electron plein écran.
+Ce projet propose une interprétation visuelle d’un menu principal pour **Modern Warfare 4**. Il met en scène plusieurs modes de jeu et une interface immersive dans une application Electron plein écran. Développé avec passion par son développeur.
 
 ## Fonctionnalités
 
