@@ -10,6 +10,8 @@
 
 [ALOUS FRANCE](https://alous.fr) · [Licence](license.md)
 
+![capture](public/image.png)
+
 </div>
 
 ---
@@ -25,6 +27,7 @@
 - [Compilation](#compilation)
 - [État du projet](#état-du-projet)
 - [Auteur et licence](#auteur-et-licence)
+- [Captures](#captures)
 
 ## Pourquoi ce projet ?
 
@@ -120,3 +123,13 @@ Le dépôt présente un concept d’interface et une configuration de packaging 
 Développé par **RIBOTE--MORAL Noa** ([ALOUS FRANCE](https://alous.fr)) · [LinkedIn](https://www.linkedin.com/in/ribote-noa)
 
 Le projet est distribué sous licence MIT. Consultez [license.md](license.md) pour les conditions complètes.
+
+## Captures
+
+![capture](public/image.png)
+![capture](public/image2.png)
+![capture](public/image3.png)
+![capture](public/image4.png)
+![capture](public/image5.png)
+![capture](public/image6.png)
+![capture](public/image7.png)
